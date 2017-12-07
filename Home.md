@@ -1,0 +1,117 @@
+Welcome to the com.castsoftware.labs.spring.integration wiki!
+
+>Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
+The extension is published under GNU LGPL v3 open source license
+
+# Introduction
+This extension adds support for **Spring Integration**.
+It manages the following aspects:
+- @ServiceActivator annotation management
+- jmscontext.xml XML file management
+- anything else worth to be mentioned...
+
+# In what situation should you install this extension?
+When your JEE application uses **Spring Integration**, especially @ServiceActivator annotation and jmscontext.xml XML configuration file for JMS, and you want to compute transactions.
+
+
+# Spring Integration versions compatibility
+
+This extension is compatible with following versions of Spring Integration:
+
+| Spring Integration version   | Supported | Comment |
+| -----------------------------|:---------:|:--------|
+| Spring Integration 2.0.x          |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
+| Spring Integration 2.1.x          |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
+| Spring Integration 2.2.x          |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
+| Spring Integration 3.0.x          |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
+| Spring Integration 4.0.x          |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
+| **Spring Integration 4.1.x**      |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
+| Spring Integration 4.2.x          |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
+
+
+# CAST AIP compatibility
+
+This extension is compatible with all AIP versions from 7.3.6 to 8.2.7, and will be also in future versions.
+It relies on Extension SDK API, and come with its own AIP upgrade (
+
+# Supported DBMS servers
+
+This extension is compatible with the following DBMS servers (hosting the Analysis Service):
+
+| CAST AIP release       | CSS2 | Oracle | Microsoft |
+| -----------------------|:----:|:------:|:--------: |
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
+
+# Configuration instructions
+
+Once registered, this extension is integrated to the normal process of a JEE analysis.
+
+
+# Operation instructions
+
+## Source preparation and analysis configuration instructions
+none.       
+the extension will work both at analysis level (during JEE analysis) as well as at application level (after all analyzers)
+
+
+## Analysis processing
+
+Analysis will be conducted as follow:       
+* The JEE analyzer will run on the selected source code, and Spring Integration extension will be called to process the annotation.
+  * This task writes in the JEE log file, important to check.          
+* The application level part will run on the selected source code, and it will process the JMS XML configuration file(s).
+  * This task writes in the XXXXXXXXXX log file, important to check.   
+     
+
+## Checks to be performed upon analysis
+
+As for any analysis, the following checks must be performed in order to ensure correct results:       
+* Check the logs described above:
+  * Errors should be fixed.
+  * Warning messages should be explained or fixed        
+Following Warning message is harmless (and expected): you should ignore them         
+> Warning	MODULMSG ; Job execution	<a message ...>         
+
+* Check Analysis Unit content
+  * Objects created will be reported in the log. The AU content will also reflect this.
+    
+Sample AU content:
+
+<insert screen-shot of CMS AU content with specific object types created>
+
+
+# What results can you expect?
+
+Custom objects will be created in Analysis Service as follow:
+
+## List of custom objects
+| ID          | icon     | Custom object type             | 
+| ------------|:--------:|:-------------------------------|
+| **_2106007_**     |          | Service Activator InputChannel |
+| _**2106007**_     |          | Service Activator OutputChannel|
+
+<TODO : adapt the IDs when the correct MM is published>
+
+## List of links between custom objects
+| link type       | Caller type     | Callee type     | Comment                                                         | 
+| ----------------|:----------------|:----------------|:----------------------------------------------------------------|
+| calllink        | <aType>         |  <aType>        |  <explain the criteria for link creation >                      |
+
+## Sample graphical view in Enlighten
+
+<Insert here a representative GV depicting the custom objects created and their links with Java methods>
+
+
+## List of quality rules 
+
+none
+
+
+# Known issues
+
+- none reported
+
+
+# Limitations and potential enhancements
+
+- add any if known enhancement
