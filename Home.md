@@ -20,8 +20,7 @@ It manages the following aspects:
 
 
 # In what situation should you install this extension?
-When your JEE application uses **Spring Integration**, especially @ServiceActivator, @transformer, @filter,  @splitter, 
-@gateway, @router, @aggregator,  @inbound-channel-adapter and  @publisher annotation and jmscontext.xml XML configuration file for JMS, and you want to compute transactions.
+When your JEE application uses **Spring Integration**, especially any annotation listed above and/or jmscontext.xml XML configuration file for JMS, and you want to compute transactions.
 
 
 # Spring Integration versions compatibility
@@ -81,7 +80,7 @@ Analysis will be conducted as follow:
 * The JEE analyzer will run on the selected source code, and Spring Integration extension will be called to process the annotation.
   * This task writes in the JEE log file, important to check.          
 * The application level part will run on the selected source code, and it will process the JMS XML configuration file(s).
-  * This task writes in the XXXXXXXXXX log file, important to check.   
+  * This task writes in the XXXX log file, important to check.   
      
 
 ## Checks to be performed upon analysis
