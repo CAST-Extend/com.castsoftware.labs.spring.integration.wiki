@@ -7,11 +7,20 @@ The extension is published under GNU LGPL v3 open source license
 This extension adds support for **Spring Integration**.
 It manages the following aspects:
 - @ServiceActivator annotation management
+- @transformer, 
+- @filter, 
+- @splitter, 
+- @gateway, 
+- @router, 
+- @aggregator, 
+- @inbound-channel-adapter, 
+- @publisher
 - jmscontext.xml XML file management
 - anything else worth to be mentioned...
 
 # In what situation should you install this extension?
-When your JEE application uses **Spring Integration**, especially @ServiceActivator annotation and jmscontext.xml XML configuration file for JMS, and you want to compute transactions.
+When your JEE application uses **Spring Integration**, especially @ServiceActivator, @transformer, @filter,  @splitter, 
+@gateway, @router, @aggregator,  @inbound-channel-adapter and  @publisher annotation and jmscontext.xml XML configuration file for JMS, and you want to compute transactions.
 
 
 # Spring Integration versions compatibility
