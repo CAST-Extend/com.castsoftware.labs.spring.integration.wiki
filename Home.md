@@ -6,17 +6,18 @@ The extension is published under GNU LGPL v3 open source license
 # Introduction
 This extension adds support for **Spring Integration**.
 It manages the following aspects:
-- @ServiceActivator annotation management
-- @transformer, 
-- @filter, 
-- @splitter, 
-- @gateway, 
-- @router, 
-- @aggregator, 
-- @inbound-channel-adapter, 
-- @publisher
-- jmscontext.xml XML file management
-- anything else worth to be mentioned...
+* Create objects and links for the following annotations (as well as suppress JEE log warnings for these annotations):
+- @ServiceActivator 
+- @Transformer, 
+- @Filter, 
+- @Splitter, 
+- @Gateway, 
+- @Router, 
+- @Aggregator, 
+- @InboundChannelAdapter, 
+- @Publisher
+* Parse **jmscontext.xml** XML file : generates XYZ (to be completed)
+
 
 # In what situation should you install this extension?
 When your JEE application uses **Spring Integration**, especially @ServiceActivator, @transformer, @filter,  @splitter, 
@@ -40,7 +41,7 @@ This extension is compatible with following versions of Spring Integration:
 
 # CAST AIP compatibility
 
-This extension is compatible with all AIP versions from 7.3.6 to 8.2.7, and will be also in future versions.
+This extension is compatible with all AIP versions from 7.3.6 to 8.2.7, 8.3.0 and will be also in future versions.
 It relies on Extension SDK API, and come with its own AIP upgrade (
 
 # Supported DBMS servers
@@ -53,7 +54,14 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 # Configuration instructions
 
-Once registered, this extension is integrated to the normal process of a JEE analysis.
+Once registered (Manage Extension with Server Manager), this extension is integrated to the normal process of a JEE analysis.
+In order to enable the Environment profile part of the extension, you need to perform the following steps:
+* Edit Application
+* Select Analysis tab
+* In JEE tab, Frameworks pane:
+** Add custom Environment profile named **Spring Integration annotation managed by SDK**
+
+* Save settings
 
 
 # Operation instructions
