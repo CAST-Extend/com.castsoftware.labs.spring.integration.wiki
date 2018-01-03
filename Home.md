@@ -106,14 +106,14 @@ Sample AU content:
 Custom objects will be created in Analysis Service as follow:
 
 ## List of custom objects
-| ID          | icon     | Custom object type             | 
-| ------------|:--------:|:-------------------------------|
-| **_2035000_**     |          | Spring Integration InputChannel|
-| _**2035001**_     |          | Spring Integration OutputChannel|
-| _**2035006**_     |          | Spring Integration DiscardChannel|
-| _**2035012**_     |          | Spring Integration requestChannel|
-| _**2035013**_     |          | Spring Integration replyChannel|
-| _**2035014**_     |          | Spring Integration Channel|
+| ID              | icon     | Custom object type                | 
+| ----------------|:--------:|:----------------------------------|
+| **_2035001_**   |          | Spring Integration Input Channel  |
+| _**2035002**_   |          | Spring Integration Output Channel |
+| _**2035006**_   |          | Spring Integration Discard Channel|
+| _**2035012**_   |          | Spring Integration Request Channel|
+| _**2035013**_   |          | Spring Integration Reply Channel  |
+| _**2035014**_   |          | Spring Integration Channel        |
 
 
 
