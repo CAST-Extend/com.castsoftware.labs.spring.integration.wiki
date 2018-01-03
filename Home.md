@@ -96,8 +96,13 @@ Custom objects will be created in Analysis Service as follow:
 ## List of custom objects
 | ID          | icon     | Custom object type             | 
 | ------------|:--------:|:-------------------------------|
-| **_2106007_**     |          | Service Activator InputChannel |
-| _**2106007**_     |          | Service Activator OutputChannel|
+| **_2035000_**     |          | Spring Integration InputChannel|
+| _**2035001**_     |          | Spring Integration OutputChannel|
+| **_2035002_**     |          | Spring Integration Channel|
+| _**2035003**_     |          | Spring Integration DiscardChannel|
+| _**2035004**_     |          | Spring Integration requestChannel|
+| _**2035005**_     |          | Spring Integration replyChannel|
+
 
 <TODO : adapt the IDs when the correct MM is published>
 
