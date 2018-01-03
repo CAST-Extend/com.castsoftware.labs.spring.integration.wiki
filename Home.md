@@ -60,6 +60,10 @@ In order to enable the Environment profile part of the extension, you need to pe
 * Select Analysis tab
 * In JEE tab, Frameworks pane:
 ** Add custom Environment profile named **Spring Integration annotation managed by SDK**
+![Add env profile](https://github.com/CAST-Extend/com.castsoftware.labs.spring.integration/blob/master/Add%20Spring%20Integration%20AEX.png)
+
+results in CAST Management Studio:
+![Resulting pane](https://github.com/CAST-Extend/com.castsoftware.labs.spring.integration/blob/master/Add%20Spring%20Integration%20AEX%20-%20result%20in%20CMS.png)
 
 * Save settings
 
