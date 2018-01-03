@@ -98,10 +98,11 @@ Custom objects will be created in Analysis Service as follow:
 | ------------|:--------:|:-------------------------------|
 | **_2035000_**     |          | Spring Integration InputChannel|
 | _**2035001**_     |          | Spring Integration OutputChannel|
-| **_2035002_**     |          | Spring Integration Channel|
-| _**2035003**_     |          | Spring Integration DiscardChannel|
-| _**2035004**_     |          | Spring Integration requestChannel|
-| _**2035005**_     |          | Spring Integration replyChannel|
+| _**2035006**_     |          | Spring Integration DiscardChannel|
+| _**2035012**_     |          | Spring Integration requestChannel|
+| _**2035013**_     |          | Spring Integration replyChannel|
+| _**2035014**_     |          | Spring Integration Channel|
+
 
 
 <TODO : adapt the IDs when the correct MM is published>
