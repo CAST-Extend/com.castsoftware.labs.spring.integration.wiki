@@ -4,7 +4,7 @@ Welcome to the com.castsoftware.labs.spring.integration wiki!
 The extension is published under GNU LGPL v3 open source license
 
 # Introduction
-This extension adds support for **Spring Integration**.
+This extension adds support for **Spring Integration** as well as Spring JMS.
 It manages the following aspects:
 * Create objects and links for the following annotations (as well as suppress JEE log warnings for these annotations):
 - @ServiceActivator 
@@ -22,6 +22,17 @@ It manages the following aspects:
 # In what situation should you install this extension?
 When your JEE application uses **Spring Integration**, especially any annotation listed above and/or jmscontext.xml XML configuration file for JMS, and you want to compute transactions.
 
+## Use cases
+
+This extension provides the following support:
+* **Knowledge Discovery** : a green tick indicates that Impact Analysis within Enlighten is supported, as far as links accuracy permits
+* **Function Points (transactions)**: a green tick indicates that OMG Function Point counting and Transaction Risk Index are supported
+* **Sizing**: a green tick indicates that the quality model can measure technical sizes
+* **Quality**: a green tick indicates that a minimum set of Quality Rules exists
+
+| Knowledge Discovery | FP count  | Sizing | Quality |
+|:-------------------:|:---------:|:------:|:-------:|
+| ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/error.png)| 
 
 # Spring Integration versions compatibility
 
@@ -41,7 +52,7 @@ This extension is compatible with following versions of Spring Integration:
 # CAST AIP compatibility
 
 This extension is compatible with all AIP versions from 7.3.6 to 8.2.7, 8.3.0 and will be also in future versions.
-It relies on Extension SDK API, and come with its own AIP upgrade (
+It relies on Extension SDK API, and comes with its own AIP upgrade (backward compatible)
 
 # Supported DBMS servers
 
@@ -115,9 +126,6 @@ Custom objects will be created in Analysis Service as follow:
 | _**2035014**_   |          | Spring Integration Channel        |
 
 
-
-<TODO : adapt the IDs when the correct MM is published>
-
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
@@ -145,6 +153,8 @@ none
 
 ## Versions
 
-## Version 1.0.0 Release Notes
-## Version 1.5.0 Release Notes
-* bla
+### Version 1.4.1 Release Notes
+### Version 1.4.1 Release Notes
+* Added .aex file for annotation warning removal. Automatically installed, but need to be selected for each application in CMS.
+### Version 1.5.0 Release Notes
+* JMS XML file support 
