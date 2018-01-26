@@ -151,10 +151,13 @@ none
 - add any if known enhancement
 
 
-## Versions
+# Versions
 
-### Version 1.4.1 Release Notes
-### Version 1.4.1 Release Notes
+## Version 1.4.0 Release Notes
+*  First public version
+
+## Version 1.4.1 Release Notes
 * Added .aex file for annotation warning removal. Automatically installed, but need to be selected for each application in CMS.
-### Version 1.5.0 Release Notes
+
+## Version 1.5.0 Release Notes
 * JMS XML file support 
