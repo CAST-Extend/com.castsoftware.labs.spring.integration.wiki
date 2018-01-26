@@ -7,7 +7,7 @@ The extension is published under GNU LGPL v3 open source license
 This extension adds support for **Spring Integration** as well as Spring JMS.
 It manages the following aspects:
 * Create objects and links for the following annotations (as well as suppress JEE log warnings for these annotations):
-- @ServiceActivator 
+-- @ServiceActivator 
 - @Transformer, 
 - @Filter, 
 - @Splitter, 
