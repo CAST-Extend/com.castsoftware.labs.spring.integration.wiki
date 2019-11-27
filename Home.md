@@ -162,3 +162,6 @@ none
 
 ## Version 1.5.0 Release Notes
 * JMS XML file support 
+
+## Version 1.8.0 Release Notes
+* Performance fix  
