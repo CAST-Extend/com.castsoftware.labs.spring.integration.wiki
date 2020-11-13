@@ -164,4 +164,7 @@ none
 * JMS XML file support 
 
 ## Version 1.8.0 Release Notes
-* Performance fix  
+* Performance fix
+
+## Version 1.8.1 Release Notes
+* aex file rename to copy Envprofs folder and file  
