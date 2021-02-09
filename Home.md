@@ -168,3 +168,6 @@ none
 
 ## Version 1.8.1 Release Notes
 * aex file rename to copy Envprofs folder and file  
+
+## Version 1.8.2 Release Notes
+* Fix to search  & analyze all xml files.   
